@@ -14,7 +14,7 @@ A simple visualization of how the play screen will look like
 The main character is our robot, Hobson. He'll move to be able to move left, right, up and down, and stay alive for as much as he can stay inside the rectangle without hitting any edge. 
 The score will be displayed in the right corner of the screen. The dots in the drawing are losing their intensity because the objects will appear one after another, after the one before it was picked up by the player.  
 
-In the final version, players will be able to set the intensity of the speed the character has and enjoy more challenging features in new levels.
+In the final version, players will be able to set the intensity of the speed the character has and enjoy more challenging features on more levels.
 
 ## He A Hero 
 This game was inspired by a 'Guitar Hero' game. 
@@ -24,9 +24,14 @@ A representing drawing :
 
 Hobson will still be our main character, but this time house-waste will fall from the sky. The player will test their instincts and reflexes by moving left and right to catch every object that falls. The purpose is to touch the objects in the order they fall without missing. Every object adds up points for the high score. 
 Controls can be adjusted to this game as well, the player will be able to choose how fast the object will fall. 
-In the final prototype 
+In the final prototype, a ranking system might be added to be able to connect the players between them and compete with each other. 
+The game will become harder and harder on intensity but the rules of this game will never change. 
 
 
 # In-game UI designs
+The UI designs used in this game are going to be simple and clear, using a black and white contrast and hovering effects for feedback.  
 
+![](https://cdn.discordapp.com/attachments/652175290524499981/652272493314179072/Main_1.JPG)
+
+The title of the game will also be a button, triggering the robot specification page.  
 
