@@ -1,1 +1,1 @@
-### We have to present ourself, name and a lil picture won't hurt 
+### We have to present ourself, name, role in the project ( like designer , artist )  and a lil picture won't hurt 
