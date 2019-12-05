@@ -1,4 +1,4 @@
-Welcome to the Assisted Living group game wiki
+# Welcome to the Assisted Living group game wiki
 
 ![](https://cdn.discordapp.com/attachments/652175290524499981/652180722781519882/hobson.jpg)
 
