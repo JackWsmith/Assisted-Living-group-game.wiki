@@ -17,6 +17,12 @@ A couple of objects to visualize the kind of art style we are opting for.  In bo
 
 
 ## Character art
-Early sketches of the robot - high-quality drawings, and 3D model of Hobson.
+Early sketches of the robot and 3D model of Hobson.
+![](https://cdn.discordapp.com/attachments/652175290524499981/652240349133275146/robot_drawing.jpg)
+
+ more define drawings 
 
 ![](https://cdn.discordapp.com/attachments/652175290524499981/652194706603900938/sketches.jpg)
+
+
+
