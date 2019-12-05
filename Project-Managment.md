@@ -10,6 +10,9 @@ The designer and the artist worked together to complete the final design of Hobs
 The artist and designer visually communicate all the discussed ideas, materializing them into characters, assets, and a user interface.  
 The designer also created the interface of the game, changing ideas and adapting them to weekly situations. When certain aspects were clear, the designer became also the programmer and as an artist, created a model interface of how the final prototype should look like. 
 
+# Project Development 
+The technical part of this game will be carried out by the programmer of the group. He will be in charge of all the functions needed to let the player control the character, the physics elements, game over pages, sound and character animation, power-ups and lives left. 
+
 
 
  
