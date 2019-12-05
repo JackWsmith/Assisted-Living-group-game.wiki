@@ -11,7 +11,7 @@ The setting button will trigger the control page, who gives the player the abili
 
 ## Character art
 
-
+When coming up with the design for the robot, other films and games came into the inspiration but it was mostly what we thought would make the most effective and comforting aesthetic for the user. Functionality was a primary concept for the Hobson robot. Wheels and extendable arms were a must-have in designing it, all while having a humanoid appearance for the customer inevitably buying the product. Deciding on overall shape and appearance came down to simplicity and how it would interact with the space around it. A slender/sleek design was preferred due to this.
 Early sketches of the robot and 3D model of Hobson.
 ![](https://cdn.discordapp.com/attachments/652175290524499981/652240349133275146/robot_drawing.jpg)
 
