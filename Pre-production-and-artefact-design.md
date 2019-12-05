@@ -20,7 +20,7 @@ In the final version, players will be able to set the intensity of the speed the
 This game was inspired by a 'Guitar Hero' game. 
 A representing drawing :
 
-https://cdn.discordapp.com/attachments/652175290524499981/652254986473832449/hero2.jpg
+![](https://cdn.discordapp.com/attachments/652175290524499981/652254986473832449/hero2.jpg)
 
 Hobson will still be our main character, but this time house-waste will fall from the sky. The player will test their instincts and reflexes by moving left and right to catch every object that falls. The purpose is to touch the objects in the order they fall without missing. Every object adds up points for the high score. 
 Controls can be adjusted to this game as well, the player will be able to choose how fast the object will fall. 
