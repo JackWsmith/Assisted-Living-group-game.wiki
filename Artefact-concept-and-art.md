@@ -10,12 +10,13 @@ The setting button will trigger the control page, who gives the player the abili
 
 
 ## Concept art
-2d design assets
+### ## 2d design assets
 ![](https://cdn.discordapp.com/attachments/652175290524499981/652194718649810999/can.jpg)
 A couple of objects to visualize the kind of art style we are opting for in the games.  In both of the minigames, there are objects that need to be picked up. By making them into house waste objects it will represent Holborn's ability to clean in a fun way.  
-
+### background
 
 
 ## Character art
 Early sketches of the robot - high-quality drawings, and 3D model of Hobson.
-background, assets, 
+
+![](https://cdn.discordapp.com/attachments/652175290524499981/652194706603900938/sketches.jpg)
