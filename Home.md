@@ -1,5 +1,5 @@
 Welcome to the Assisted Living group game wiki
 ****
-# Art
+# [Art ](https://github.com/JackWsmith/Assisted-Living-group-game/wiki/Art)
 # Design 
 # Function 
