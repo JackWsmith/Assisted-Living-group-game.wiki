@@ -13,6 +13,10 @@ The designer also created the interface of the game, changing ideas and adapting
 # Project Development 
 The technical part of this game will be carried out by the programmer of the group. He will be in charge of all the functions needed to let the player control the character, the physics elements, game over pages, sound and character animation, power-ups and lives left. 
 
+# Gantt Chart 
+
+![](https://github.com/JackWsmith/Assisted-Living-group-game/blob/Development/Gantt%20chart.JPG)
+
 
 
  
