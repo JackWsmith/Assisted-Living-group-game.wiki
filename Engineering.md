@@ -69,7 +69,7 @@ public class Level1Select : MonoBehaviour
 
 ```
 
-# Snake Movement Script
+# HollySNAKE Movement Script
 ```
 
 using System.Collections;
@@ -140,4 +140,162 @@ public class Movement : MonoBehaviour
 }
 
 ```
+# He A Hero Hitting Block Script
+```
+
+using System.Collections;
+using System.Collections.Generic;
+using UnityEngine;
+
+public class BlockColliderScript : MonoBehaviour
+{
+    void Update()
+    {
+if (Input.GetKeyDown(KeyCode.D) && triggerStay)
+        {
+            print("You Hit the Orange Block");
+        }
+    }
+
+    bool triggerStay = false;
+
+    void OnTriggerEnter(Collider collision)
+    {
+        if (collision.gameObject.CompareTag("block"))
+        {
+            triggerStay = true;
+            print("Orange Block can be Hit");
+        }
+    }
+
+    void OnTriggerExit (Collider collision)
+    {
+if (collision.gameObject.CompareTag("block"))
+        {
+            triggerStay = false;
+            print("Block Missed");
+        }
+    }
+
+}
+
+=========================================================
+
+using System.Collections;
+using System.Collections.Generic;
+using UnityEngine;
+
+public class BlockColliderScript1 : MonoBehaviour
+{
+    void Update()
+    {
+if (Input.GetKeyDown(KeyCode.F) && triggerStay)
+        {
+            print("You Hit the Pink Block");
+        }
+    }
+
+    bool triggerStay = false;
+
+    void OnTriggerEnter(Collider collision)
+    {
+        if (collision.gameObject.CompareTag("block1"))
+        {
+            triggerStay = true;
+            print("Pink Block can be Hit");
+        }
+    }
+
+    void OnTriggerExit (Collider collision)
+    {
+if (collision.gameObject.CompareTag("block1"))
+        {
+            triggerStay = false;
+            print("Pink Block Missed");
+        }
+    }
+
+}
+
+=========================================================
+
+using System.Collections;
+using System.Collections.Generic;
+using UnityEngine;
+
+public class BlockColliderScript2 : MonoBehaviour
+{
+    void Update()
+    {
+if (Input.GetKeyDown(KeyCode.J) && triggerStay)
+        {
+            print("You Hit the Green Block");
+        }
+    }
+
+    bool triggerStay = false;
+
+    void OnTriggerEnter(Collider collision)
+    {
+        if (collision.gameObject.CompareTag("block2"))
+        {
+            triggerStay = true;
+            print("Green Block can be Hit");
+        }
+    }
+
+    void OnTriggerExit (Collider collision)
+    {
+if (collision.gameObject.CompareTag("block2"))
+        {
+            triggerStay = false;
+            print("Green Block Missed");
+        }
+    }
+
+}
+
+
+=========================================================
+
+using System.Collections;
+using System.Collections.Generic;
+using UnityEngine;
+
+public class BlockColliderScript3 : MonoBehaviour
+{
+    void Update()
+    {
+if (Input.GetKeyDown(KeyCode.K) && triggerStay)
+        {
+            print("You Hit the Yellow Block");
+        }
+    }
+
+    bool triggerStay = false;
+
+    void OnTriggerEnter(Collider collision)
+    {
+        if (collision.gameObject.CompareTag("block3"))
+        {
+            triggerStay = true;
+            print("Yellow Block can be Hit");
+        }
+    }
+
+    void OnTriggerExit (Collider collision)
+    {
+if (collision.gameObject.CompareTag("block3"))
+        {
+            triggerStay = false;
+            print("Yellow Block Missed");
+        }
+    }
+
+}
+
+
+```
+
+
 [Derek Wallis]
