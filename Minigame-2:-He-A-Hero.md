@@ -1,4 +1,4 @@
-# Minigame 2
+# Minigame 2: He A Hero
 
 The first minigame is a guitar hero inspired game that will be designed using fruit and a chopping board. Temporary fruit assets have been used to create a prototype that represents how the final prototype will function.
 
