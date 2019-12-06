@@ -22,4 +22,9 @@ Early sketches of the robot and 3D model of Hobson.
 ![](https://cdn.discordapp.com/attachments/652175290524499981/652194706603900938/sketches.jpg)
 
 
+## Research and inspirations
+
+A screenshot from Little Nightmares showing off the camera perspective in the game. 
+
+
 
