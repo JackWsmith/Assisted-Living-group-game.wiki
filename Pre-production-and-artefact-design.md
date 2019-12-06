@@ -42,5 +42,7 @@ Hovering over 'Play' will trigger two other buttons which let the player pick wh
 The setting page offers access to a couple of settings from both games related to sound and intensity. 
 ![](https://cdn.discordapp.com/attachments/652175290524499981/652278817439612938/last.JPG)
 
-
+## Character models
+The first iteration of the character model. This was also a test for a simple rig needed fro animation. 
+![](https://github.com/JackWsmith/Assisted-Living-group-game/blob/Development/Hobson%20first.JPG) 
 
