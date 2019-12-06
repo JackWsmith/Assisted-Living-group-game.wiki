@@ -4,6 +4,7 @@ The Level select screen will be a level in wich the character moves to a set pla
 
 ![LevelHubGif](https://user-images.githubusercontent.com/58529814/70341356-aef28f80-184a-11ea-8342-e14a46cfb431.gif)
 
+[Derek Wallis]
 # Minigame 1: HollySNAKE
 
 The first minigame is inspired by Snake and will feature the main character Hobson moving around a room collecting things while obstacles spawn that he must avoid. The prototype for this feature currently has the movement completed.
@@ -12,6 +13,7 @@ The first minigame is inspired by Snake and will feature the main character Hobs
 
 The above image shows the game with the character moving however the items he will need to pickup as well as the items he will need to avoid have not been implemented yet.
 
+[Derek Wallis]
 # Minigame 2: He A Hero
 
 The second minigame is a Guitar Hero inspired game that will be designed using fruit and a chopping board. Temporary fruit assets have been used to create a prototype that represents how the final prototype will function.
@@ -26,11 +28,14 @@ The event happening in the above GIFs represent someone playing the game in its 
 
 This is currently bound to "D", "F", "J" and "K" as these are commonly used when touch typing due to having bumps on the F and the J key.
 
+[Derek Wallis]
 # Scripts Used
 
 # Level Selection Script
 
-```public class Level1Select : MonoBehaviour
+```
+
+public class Level1Select : MonoBehaviour
 {
     void Update()
     {
@@ -60,11 +65,79 @@ This is currently bound to "D", "F", "J" and "K" as these are commonly used when
         }
     }
 
-}```
+} 
 
-# Level Selection Script
+```
+
+# Snake Movement Script
+```
+
+using System.Collections;
+using System.Collections.Generic;
+using UnityEngine;
+
+public class Movement : MonoBehaviour
+{
+    public float autoMove;
+    private Vector2Int mapPosition;
+    public float autoMoveLimit;
+    private Vector2Int moveDirection;
+
+    void Moving()
+    {
+        mapPosition = new Vector2Int(10, 10);
+        autoMoveLimit = 0.5f;
+        autoMove = autoMoveLimit;
+        moveDirection = new Vector2Int(1, 0);
+    }
+
+    void Update()
+    {
+        if (Input.GetKeyDown(KeyCode.UpArrow)) {
+            moveDirection.y = +1;
+            moveDirection.x = 0;
+        }
+
+        if (Input.GetKeyDown(KeyCode.DownArrow))
+        {
+            moveDirection.y = -1;
+            moveDirection.x = 0;
+        }
+
+        if (Input.GetKeyDown(KeyCode.LeftArrow))
+        {
+            moveDirection.y = 0;
+            moveDirection.x = -1;
+        }
+
+        if (Input.GetKeyDown(KeyCode.RightArrow))
+        {
+            moveDirection.y = 0;
+            moveDirection.x = +1;
+        }
+
+        autoMove += Time.deltaTime;
+        if (autoMove >= autoMoveLimit)
+        {
+            mapPosition += moveDirection;
+            autoMove -= autoMoveLimit;
+        }
 
 
+        transform.position = new Vector3(mapPosition.x, mapPosition.y);
+        transform.eulerAngles = new Vector3(0, 0, GetAngleFromVector(moveDirection) - 90);
 
+    }
 
+        private float GetAngleFromVector(Vector2Int facing)
+    {
+        float n = Mathf.Atan2(facing.y, facing.x) * Mathf.Rad2Deg;
+        if (n < 0) n += 360;
+        return n;
+
+    }
+
+}
+
+```
 [Derek Wallis]
