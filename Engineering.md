@@ -1,3 +1,9 @@
+# Level Select Hub
+
+The Level select screen will be a level in wich the character moves to a set plate and can press a button to enter that level currently character movement is not implemented however the main function of the level hub is implemented as you can switch to another level by pressing spacebar when standing on the plate. This is shown in the GIF below:
+
+![LevelHubGif](https://user-images.githubusercontent.com/58529814/70340991-d563fb00-1849-11ea-8ba3-4ee267ffc767.gif)
+
 # Minigame 1: HollySNAKE
 
 The first minigame is inspired by Snake and will feature the main character Hobson moving around a room collecting things while obstacles spawn that he must avoid. The prototype for this feature currently has the movement completed.
