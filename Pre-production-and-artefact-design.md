@@ -21,7 +21,7 @@ This game was inspired by a 'Guitar Hero' game.
 A representing drawing :
 
 ![](https://cdn.discordapp.com/attachments/652175290524499981/652254986473832449/hero2.jpg)
-[Enisa Apetri]
+
 Hobson will be our main character seen from another perspective. The player will test their instincts and reflexes by moving left and right to catch every object that falls. The purpose is to touch the objects in the order they fall without missing. Every object adds up points for the high score. 
 Controls can be adjusted to this game as well, the player will be able to choose how fast the object will fall. 
 In the final prototype, a ranking system might be added to be able to connect the players between them and compete with each other. 
@@ -32,14 +32,14 @@ The game will become harder and harder on intensity but the rules of this game w
 The UI designs used in this game are going to be simple and clear, using a black and white contrast and hovering effects for feedback.  
 
 ![](https://cdn.discordapp.com/attachments/652175290524499981/652272493314179072/Main_1.JPG)
-[Enisa Apetri]
+
 The title of the game will also be a button, triggering the robot specification page.  
 
 ![](https://cdn.discordapp.com/attachments/652175290524499981/652272503678435358/main_2_p.JPG)
-[Enisa Apetri]
+
 Hovering over 'Play' will trigger two other buttons which let the player pick which game he wants to engage in. 
 ![](https://cdn.discordapp.com/attachments/652175290524499981/652277352805433354/3.JPG)
- [Enisa Apetri]
+
 The setting page offers access to a couple of settings from both games related to sound and intensity. 
 ![](https://cdn.discordapp.com/attachments/652175290524499981/652278817439612938/last.JPG)
 [Enisa Apetri]
