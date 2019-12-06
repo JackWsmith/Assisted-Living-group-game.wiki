@@ -46,3 +46,10 @@ The setting page offers access to a couple of settings from both games related t
 The first iteration of the character model. This was also a test for a simple rig needed for animation. The character has a basic design at this stage and will be improved further in development. 
 ![](https://github.com/JackWsmith/Assisted-Living-group-game/blob/Development/Hobson%20first.JPG) 
 
+[Jack W Smith]
+
+The most updated character design, this model has more distinctive features from concept drawings such as the wheels and head shape. A rig would be added for animation purposes. 
+
+![](https://github.com/JackWsmith/Assisted-Living-group-game/blob/Development/Hobson%20updated.JPG)
+
+[Jack W Smith]
