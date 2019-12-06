@@ -17,6 +17,8 @@ The technical part of this game will be carried out by the programmer of the gro
 
 ![](https://github.com/JackWsmith/Assisted-Living-group-game/blob/Development/Gantt%20chart.JPG)
 
+[Jack W Smith]
+
 
 
  
