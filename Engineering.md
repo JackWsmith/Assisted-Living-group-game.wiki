@@ -30,7 +30,7 @@ This is currently bound to "D", "F", "J" and "K" as these are commonly used when
 
 # Level Selection Script
 
-public class Level1Select : MonoBehaviour
+```public class Level1Select : MonoBehaviour
 {
     void Update()
     {
@@ -60,11 +60,11 @@ public class Level1Select : MonoBehaviour
         }
     }
 
-}
+}```
 
 # Level Selection Script
 
-[Level1Select.txt](https://github.com/JackWsmith/Assisted-Living-group-game/files/3933279/Level1Select.txt)
+
 
 
 [Derek Wallis]
