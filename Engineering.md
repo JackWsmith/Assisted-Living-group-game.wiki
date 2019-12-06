@@ -30,11 +30,6 @@ This is currently bound to "D", "F", "J" and "K" as these are commonly used when
 
 # Level Selection Script
 
-using System.Collections;
-using System.Collections.Generic;
-using UnityEngine;
-using UnityEngine.SceneManagement;
-
 public class Level1Select : MonoBehaviour
 {
     void Update()
