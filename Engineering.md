@@ -26,4 +26,47 @@ The event happening in the above GIFs represent someone playing the game in its 
 
 This is currently bound to "D", "F", "J" and "K" as these are commonly used when touch typing due to having bumps on the F and the J key.
 
+# Scripts Used
+
+# Level Selection Script
+
+using System.Collections;
+using System.Collections.Generic;
+using UnityEngine;
+using UnityEngine.SceneManagement;
+
+public class Level1Select : MonoBehaviour
+{
+    void Update()
+    {
+        if (Input.GetKeyDown(KeyCode.Space) && triggerStay)
+        {
+            SceneManager.LoadScene("MiniGame1"); ;
+        }
+    }
+
+    bool triggerStay = false;
+
+    void OnTriggerEnter(Collider collision)
+    {
+        if (collision.gameObject.CompareTag("level1"))
+        {
+            triggerStay = true;
+     
+        }
+    }
+
+    void OnTriggerExit(Collider collision)
+    {
+        if (collision.gameObject.CompareTag("level1"))
+        {
+            triggerStay = false;
+       
+        }
+    }
+
+}
+
+
+
 [Derek Wallis]
