@@ -1,5 +1,3 @@
-#My Minutes
-
 Week 1.1 Module introduction.
 
 Week 1.2 The group was formed and an idea was developed through brainstorming.
