@@ -29,5 +29,9 @@ The artefact will take inspiration from several games where a 3D top down perspe
 
 A screenshot from Little Nightmares showing off the camera perspective in the game. 
 
+## Control scheme
+
+![](https://github.com/JackWsmith/Assisted-Living-group-game/blob/Development/space-bar-icon.jpg)
+
 
 
