@@ -1,5 +1,5 @@
 # Project Planning 
-## Chart 
+
 
  together we came up with the concept of a cleaning robot after a session of brainstorming ideas. In one of the meetings, the name for our fictional prototype was created, along with a rough sketch of the robot based on our research. 
 
