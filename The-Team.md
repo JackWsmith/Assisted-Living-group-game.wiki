@@ -1,6 +1,6 @@
 
 # Art and Design team
-### Jack W Smith 
+### Jack W Smith
 [Jack's Minutes ](https://github.com/JackWsmith/Assisted-Living-group-game/wiki/Jack's-Minutes)
 ### Enisa 
 
