@@ -57,4 +57,6 @@ The most updated character design, this model has more distinctive features from
 ## Environment models
 The environment designs consist of the the kitchen level and living room at this current time in development. The environments were crated with the camera angle in mind. The walls have been removed to give off the effect of the player seeing into the room instead of a conventional 1st or 3rd person camera perspective walking around a conventional room. 
 
+Kitchen model
 ![](https://github.com/JackWsmith/Assisted-Living-group-game/blob/Development/Kitchen%20model.JPG)
+
