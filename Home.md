@@ -5,5 +5,5 @@
 
 ****
 # [Concept art and vision ](https://github.com/JackWsmith/Assisted-Living-group-game/wiki/Artefact-concept-and-vision)
-# [Design ](https://github.com/JackWsmith/Assisted-Living-group-game/wiki/Design)
+# [Pre-production and Design](https://github.com/JackWsmith/Assisted-Living-group-game/wiki/Pre-production-and-artefact-design)
 # [Engineering](https://github.com/JackWsmith/Assisted-Living-group-game/wiki/Function)
