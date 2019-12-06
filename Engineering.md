@@ -297,5 +297,79 @@ if (collision.gameObject.CompareTag("block3"))
 
 ```
 
+# He A Hero Score Script
+
+```
+
+using System.Collections;
+using System.Collections.Generic;
+using UnityEngine;
+
+public class ScoreCounter : MonoBehaviour
+{
+
+    int counter = 0;
+
+    void Update()
+    {
+        
+        bool triggerStay = false;
+
+        if (Input.GetKeyDown(KeyCode.D) && triggerStay)
+            {
+                counter++;
+                print(counter);
+            }
+
+        if (Input.GetKeyDown(KeyCode.F) && triggerStay)
+        {
+            counter++;
+            print(counter);
+        }
+
+        if (Input.GetKeyDown(KeyCode.J) && triggerStay)
+        {
+            counter++;
+            print(counter);
+        }
+
+        if (Input.GetKeyDown(KeyCode.K) && triggerStay)
+        {
+            counter++;
+            print(counter);
+        }
+
+
+        void OnTriggerEnter(Collider collision)
+        {
+            if (collision.gameObject.CompareTag("catch"))
+            {
+                triggerStay = true;
+            }
+        }
+
+        void OnTriggerExit(Collider collision)
+        {
+            if (collision.gameObject.CompareTag("catch"))
+            {
+                triggerStay = false;
+            }
+        }
+
+
+
+  void OnGUI()
+    {
+        GUI.Label(new Rect(100, 100, 200, 50), "COUNTER: " + counter);
+        {
+        }
+    }
+
+
+    }
+}
+
+```
+
 
 [Derek Wallis]
