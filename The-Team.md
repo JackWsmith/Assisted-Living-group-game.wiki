@@ -1,6 +1,6 @@
 
 # Art and Design team
-### Jack William Smith 
+### Jack W Smith 
 ### Enisa 
 
 # Engineering team
