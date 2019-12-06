@@ -19,7 +19,9 @@ The technical part of this game will be carried out by the programmer of the gro
 
 [Jack W Smith]
 
+The Level Hub for the game has the main functionality it will need also i noticed that the hub level was not on the table. 
 
+[Derek Wallis]
 
  
 
