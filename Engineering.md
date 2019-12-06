@@ -2,7 +2,7 @@
 
 The Level select screen will be a level in wich the character moves to a set plate and can press a button to enter that level currently character movement is not implemented however the main function of the level hub is implemented as you can switch to another level by pressing spacebar when standing on the plate. This is shown in the GIF below:
 
-![LevelHubGif](https://user-images.githubusercontent.com/58529814/70340991-d563fb00-1849-11ea-8ba3-4ee267ffc767.gif)
+![LevelHubGif](https://user-images.githubusercontent.com/58529814/70341356-aef28f80-184a-11ea-8342-e14a46cfb431.gif)
 
 # Minigame 1: HollySNAKE
 
