@@ -31,11 +31,15 @@ A screenshot from Little Nightmares showing off the camera perspective in the ga
 
 [Jack W Smith]
 
-## Control scheme
+## Interaction mode
+
+The user will invoke actions within the game by a simple keyboard input. Based on the target user the interaction will be as simple as possible. Basic movement will exist using wasd or the arrow keys. The wasd keys will be used in a more likely case to sustain continuity with the standard for the industry. The use/interaction key will be be represented with the space bar. The aim of the interaction mode will be to avoid complexity and confusion. Due to the audience this artefact is directed towards, interaction complications may be prominent, so the controls will aim to reduce this. Conversion will also play a role. 
 
 
 ![](https://github.com/JackWsmith/Assisted-Living-group-game/blob/Development/wasd.png)
 ![](https://github.com/JackWsmith/Assisted-Living-group-game/blob/Development/space-bar-icon.jpg)
+
+[Jack W Smith]
 
 
 
