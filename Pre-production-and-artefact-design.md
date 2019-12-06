@@ -60,3 +60,9 @@ The environment designs consist of the the kitchen level and living room at this
 Kitchen model
 ![](https://github.com/JackWsmith/Assisted-Living-group-game/blob/Development/Kitchen%20model.JPG)
 
+[Jack W Smith]
+
+Living room model
+![](https://github.com/JackWsmith/Assisted-Living-group-game/blob/Development/Living%20room%20model.JPG)
+
+[Jack W Smith]
