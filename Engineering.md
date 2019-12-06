@@ -1,6 +1,14 @@
+# Minigame 1: HollySNAKE
+
+The first minigame is inspired by Snake and will feature the main character Hobson moving around a room collecting things while obstacles spawn that he must avoid. The prototype for this feature currently has the movement completed.
+
+![Snake1 Gif](https://user-images.githubusercontent.com/58529814/70340202-3ab6ec80-1848-11ea-8655-daa917a2a275.gif)
+
+The above image shows the game with the character moving however the items he will need to pickup as well as the items he will need to avoid have not been implemented yet.
+
 # Minigame 2: He A Hero
 
-The first minigame is a guitar hero inspired game that will be designed using fruit and a chopping board. Temporary fruit assets have been used to create a prototype that represents how the final prototype will function.
+The second minigame is a Guitar Hero inspired game that will be designed using fruit and a chopping board. Temporary fruit assets have been used to create a prototype that represents how the final prototype will function.
 
 ![Hero1 Gif](https://user-images.githubusercontent.com/58529814/70337456-11e02880-1843-11ea-89bf-43b1f8f20e4f.gif)
 
