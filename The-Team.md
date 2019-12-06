@@ -6,3 +6,4 @@
 
 # Engineering team
 ### Derek Wallis 
+[Derek's Minutes ](https://github.com/JackWsmith/Assisted-Living-group-game/wiki/Derek's-Minutes)
