@@ -1,1 +1,7 @@
-### We have to present ourself, name, role in the project ( like designer , artist )  and a lil picture won't hurt 
+
+# Art and Design team
+### Jack William Smith 
+### Enisa 
+
+# Engineering team
+### Derek Wallis 
