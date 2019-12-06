@@ -23,6 +23,9 @@ Early sketches of the robot and 3D model of Hobson.
 
 
 ## Research and inspirations
+The artefact will take inspiration from several games where a 3D top down perspective is used. Gathering information from currently released games similar in design is beneficial for the coursework deliverable. Games such as Little nightmares and little big planet are good examples of 2.5D perspective Games. The difference between the conceived idea for the game and something like little nightmares is the camera will be fixed and the character moves around the scene as if the player is observing. In Little Nightmares the camera follows the character around the game environment. 
+
+
 
 A screenshot from Little Nightmares showing off the camera perspective in the game. 
 
