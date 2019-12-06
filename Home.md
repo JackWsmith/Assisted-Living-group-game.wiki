@@ -9,3 +9,4 @@
 # [Engineering](https://github.com/JackWsmith/Assisted-Living-group-game/wiki/Function)
 # [Artefact requirements](https://github.com/JackWsmith/Assisted-Living-group-game/wiki/Artefact-Requirments)
 # [The Team ](https://github.com/JackWsmith/Assisted-Living-group-game/wiki/The-Team)
+# [Project Management](https://github.com/JackWsmith/Assisted-Living-group-game/wiki/Project-Managment)
