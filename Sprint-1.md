@@ -18,7 +18,7 @@
 
 Sprint Review - Report on what has been done and how: 
 
-Jack Smith
+# Jack Smith
 The main character was fully rigged ready for animations to be created in Maya and imported into Unity. 
 The character was textured for importing the asset into the Unity project ready for the final build.
 
