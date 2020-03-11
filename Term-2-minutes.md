@@ -29,7 +29,7 @@ Started research in legal and ethical issues and the final character iteration w
 Week 1.10
 High fidelity 3D models were finished and ready to export for working prototype game using Unity.
 
-Derek
+## Derek
 Week 1.1 Module introduction.
 
 Week 1.2 The group was formed and an idea was developed through brainstorming.
