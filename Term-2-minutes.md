@@ -1,4 +1,4 @@
-Jack 
+## Jack  
 Week 1.1
 Module introduction.
 
