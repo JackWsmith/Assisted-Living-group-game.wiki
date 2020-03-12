@@ -14,7 +14,27 @@ Week 5
 A user concept requirements document was created 
 
 Week 6 
-Low fidelity prototypes were created  to help the programer visualise the game idea we desicused, and the 
+Low fidelity prototypes were created to help the programer visualise the game idea we discussed. 
+
+Week 7 
+
+I created a low fidelity prototype of the menu and setting page, along with drawings of the robot to be used in the minigames.  
+
+Week 8 
+
+Worked on the report and SWOT evaluation 
+
+Week 9
+
+Created a rough look of the menu in unity.
+
+Week 10 
+
+Started to create the art for buttons and panels to be implemented later in the menu. 
+
+
+ 
+
 
 
 
