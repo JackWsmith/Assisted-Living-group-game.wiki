@@ -29,6 +29,24 @@ Started research in legal and ethical issues and the final character iteration w
 Week 1.10
 High fidelity 3D models were finished and ready to export for working prototype game using Unity.
 
+Week 2.1
+Texturing of Main Level hub was started as well as writing up the first sprint report, being SCRUM master for the week.
+
+Week 2.2
+A prototype of the artefact was shown with non textured 3D models. Texturing of the main level hub was complete and imported to Unity.
+
+Week 2.3
+The character texturing was started with adjustments to the mesh implemented. 
+
+Week 2.4
+A beta version of the artefact was shown. Texturing of the character was finished and imported into Unity.
+
+Week 2.5
+A character rig was created in preparation for animation. Manual assignment of bones in the character's arms and body had to be done for importing purposes.
+
+Week 2.6
+Animation for the character was created in Maya.
+
 ## Derek
 Week 1.1 Module introduction.
 
