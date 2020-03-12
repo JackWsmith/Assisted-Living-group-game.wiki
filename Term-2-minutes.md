@@ -81,22 +81,31 @@ Week 1.10 Second minigame has movement fully implemented and working.
 
 Week 1 
 Some of the minigames ideas changed and we created a sprint to keep track of everyone's work  
+
 Week 2 
 I kept working on my unity UI's, finishing a beta version of it. 
+
 Week 3 
-This week I added sounds to the menu, activated by the button click and background music and a toggle panel for the game to be more promotional for the artefact . 
+This week I added sounds to the menu, activated by the button click and background music and a toggle panel for the game to be more promotional for the artefact.
+ 
 Week 4 
 A beta version of the artefact was shown and I focused on finishing the assets for the minigames. 
+
 Week 5 
-I focused on finishing the design of the menu, with added animations and smoother camera transactions. 
+I focused on finishing the design of the menu, with added animations and smoother camera transactions.
+ 
 Week 6 
 I designed panels for instructions in the hub and minigame. 
+
 Week 7
 Skills Week 
+
 Week 8 
 We put all the unity projects together and we did a beta test.  
+
 Week 9 
 Feedback. 
+
 Enisa Apetri 
 
 
