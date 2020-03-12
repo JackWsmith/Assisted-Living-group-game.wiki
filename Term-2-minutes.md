@@ -45,7 +45,16 @@ Week 2.5
 A character rig was created in preparation for animation. Manual assignment of bones in the character's arms and body had to be done for importing purposes.
 
 Week 2.6
-Animation for the character was created in Maya.
+Animation for the character was created in Maya and imported into unity. An animation controller was used to assign the animation. 
+
+Week 2.7
+Skills week.
+
+Week 2.8
+All models were implemented into the final unity build and were complied with the mini games. 
+
+Week 2.9
+Feedback session.  
 
 ## Derek
 Week 1.1 Module introduction.
