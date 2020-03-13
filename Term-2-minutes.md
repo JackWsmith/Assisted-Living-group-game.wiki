@@ -89,13 +89,13 @@ Week 3
 This week I added sounds to the menu, activated by the button click and background music and a toggle panel for the game to be more promotional for the artefact.
  
 Week 4 
-A beta version of the artefact was shown and I focused on finishing the assets for the minigames. 
+A beta version of the project was shown and I focused on finishing the assets for the minigames. 
 
 Week 5 
-I focused on finishing the design of the menu, with added animations and smoother camera transactions.
+Finishing the design of the menu, with added animations and smoother camera transactions.
  
 Week 6 
-I designed panels for instructions in the hub and minigame. 
+I designed panels for control instructions in the hub and minigames. 
 
 Week 7
 Skills Week 
