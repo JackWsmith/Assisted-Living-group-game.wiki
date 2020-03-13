@@ -22,7 +22,10 @@ Sprint Review - Report on what has been done and how:
 The main character was fully rigged ready for animations to be created in Maya and imported into Unity. The bones were implemented into the mesh of the character and bound to the skin. Animations will be made in the next sprint for the character. 
 The character was textured for importing the asset into the Unity project ready for the final build. Materials were created in Maya to be used for assigning in Unity.
 
+### Derek Wallis
+The Minigames new assets were imported into the project. These were then applied in their appropriate locations as planned. Did not successfully complete character controller.
 
+(Later Addition: Jack took over creating a Character Controller)
 
 
 
