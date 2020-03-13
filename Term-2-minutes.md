@@ -77,6 +77,24 @@ Week 1.9 Created a template for the snake minigame and looked into legal issues 
 
 Week 1.10 Second minigame has movement fully implemented and working.
 
+Week 2.1 Imported assets provided by Jack into the project and began to layout the design of the finished artefact.
+
+Week 2.2 The artifact was shown with minimal textures included to receive feedback.
+
+Week 2.3 The second minigame was scrapped due to feedback so work was doen to make the first minigame work more smoothly while trying to decide a new second minigame.
+
+Week 2.4 A new minigame was decided on as a germ cleaning game so work was put into the movement of that game.
+
+Week 2.5 Assets were provided from team members and were then imported into their intended locations on the games.
+
+Week 2.6 End high fidelity assets imported and applied as well as finishing touches to mechanics for the games.
+
+Week 2.7 Skills Week
+
+Week 2.8 All assets were compiled into the project along with UI and models. These were then configured into the project.
+
+Week 2.9 Feedback session.
+
 ##Enisa 
 
 Week 1 
